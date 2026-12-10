@@ -87,7 +87,7 @@ We welcome and encourage contributions — see below for how to get involved!
 
 ---
 
-## Contributing
+## 🤝 Contributing
 
 We appreciate contributions of all kinds — from bug fixes and tests to
 documentation and new format support.
@@ -104,13 +104,18 @@ If you're planning to contribute:
    - Tests in `tests/testthat/`
 ---
 
-## License
+### 📜 Code of Conduct
 
-This package is licensed under the **GPL 3.0 License**:
-📄 [https://opensource.org/license/gpl-3.0](https://opensource.org/license/gpl-3.0)
+We follow the [**RforMassSpectrometry Code of
+Conduct**](https://rformassspectrometry.github.io/RforMassSpectrometry/articles/RforMassSpectrometry.html#code-of-conduct)
+to maintain an inclusive and respectful community.
 
-Documentation (manuals, vignettes) is licensed under **CC BY-NC-SA 4.0**:
-📄 [https://creativecommons.org/licenses/by-nc-sa/4.0/](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+## 📄 License
+
+The *MsStash* code is provided under a
+[GPL-3](https://opensource.org/license/gpl-3.0) license. The documentation,
+including the manual pages and the vignettes, are distributed under a [CC
+BY-SA](https://creativecommons.org/licenses/by-sa/4.0/) license.
 
 ---
 
