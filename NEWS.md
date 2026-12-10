@@ -1,3 +1,9 @@
+# *MsStash* version 1.1
+
+## Changes in 1.1.1
+
+- Support `MzTabM` via `MzTabMParam`.
+
 # *MsStash* version 0.99
 
 ## Changes in 0.99.0

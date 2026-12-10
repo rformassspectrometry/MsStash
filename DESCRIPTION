@@ -1,6 +1,6 @@
 Package: MsStash
 Title: Infrastructure to serialize and restore mass spectrometry data objects
-Version: 0.99.0
+Version: 1.1.1
 Authors@R:
     c(person(given = "Johannes", family = "Rainer",
              email = "Johannes.Rainer@eurac.edu",
@@ -36,6 +36,7 @@ Suggests:
     knitr,
     alabaster.base,
     fs,
+    RmzTabM,
     testthat
 License: GPL-3
 Encoding: UTF-8
@@ -48,4 +49,5 @@ Collate:
     'PlainTextParam.R'
     'AlabasterParam.R'
     'AllGenerics.R'
-Config/roxygen2/version: 8.0.0
+    'MzTabMParam.R'
+Config/roxygen2/version: 8.1.1
