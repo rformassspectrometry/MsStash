@@ -63,6 +63,7 @@ a
 }
 \seealso{
 Other MS object export and import formats.:
+\code{\link[=MzTabMParam]{MzTabMParam()}},
 \code{\link[=PlainTextParam]{PlainTextParam()}}
 }
 \author{
