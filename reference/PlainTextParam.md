@@ -47,7 +47,8 @@ with parameter `object`.
 ## See also
 
 Other MS object export and import formats.:
-[`AlabasterParam()`](https://rformassspectrometry.github.io/MsStash/reference/AlabasterParam.md)
+[`AlabasterParam()`](https://rformassspectrometry.github.io/MsStash/reference/AlabasterParam.md),
+[`MzTabMParam()`](https://rformassspectrometry.github.io/MsStash/reference/MzTabMParam.md)
 
 ## Author
 
@@ -62,7 +63,7 @@ p <- PlainTextParam()
 p
 #> Object of class:  PlainTextParam 
 #>  Parameters:
-#>  - path: [1] "/tmp/RtmpFfipSz"
+#>  - path: [1] "/tmp/Rtmpxv4ZDJ"
 
 ## For example implementations and details see the package vignette
 ```
