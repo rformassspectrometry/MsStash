@@ -83,7 +83,7 @@ a <- AlabasterParam(path = tempdir())
 a
 #> Object of class:  AlabasterParam 
 #>  Parameters:
-#>  - path: [1] "/tmp/Rtmpxv4ZDJ"
+#>  - path: [1] "/tmp/RtmpegPr0g"
 
 ## See the package vignette for example implementation and usage.
 ```

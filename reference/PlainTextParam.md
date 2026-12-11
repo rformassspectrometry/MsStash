@@ -63,7 +63,7 @@ p <- PlainTextParam()
 p
 #> Object of class:  PlainTextParam 
 #>  Parameters:
-#>  - path: [1] "/tmp/Rtmpxv4ZDJ"
+#>  - path: [1] "/tmp/RtmpegPr0g"
 
 ## For example implementations and details see the package vignette
 ```

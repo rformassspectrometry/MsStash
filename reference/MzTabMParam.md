@@ -61,7 +61,7 @@ p <- MzTabMParam()
 p
 #> Object of class:  MzTabMParam 
 #>  Parameters:
-#>  - path: [1] "/tmp/Rtmpxv4ZDJ"
+#>  - path: [1] "/tmp/RtmpegPr0g"
 
 ## For example implementations and details see the package vignette
 ```

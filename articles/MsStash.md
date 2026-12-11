@@ -348,7 +348,7 @@ The content of this folder is:
 [`library`](https://rdrr.io/r/base/library.html)`(`[`fs`](https://fs.r-lib.org)`)`\
 [`dir_tree`](https://fs.r-lib.org/reference/dir_tree.html)`(``p``)`
 
-    ## /tmp/RtmpqqIrwS/alabaster_export
+    ## /tmp/RtmphFyr8X/alabaster_export
     ## ├── OBJECT
     ## ├── _environment.json
     ## ├── intensity
