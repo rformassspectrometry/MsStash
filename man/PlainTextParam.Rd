@@ -44,7 +44,8 @@ p
 }
 \seealso{
 Other MS object export and import formats.:
-\code{\link[=AlabasterParam]{AlabasterParam()}}
+\code{\link[=AlabasterParam]{AlabasterParam()}},
+\code{\link[=MzTabMParam]{MzTabMParam()}}
 }
 \author{
 Philippine Louail, Johannes Rainer
